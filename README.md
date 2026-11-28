@@ -63,6 +63,12 @@ The helper script `scripts/setup-database.ps1` performs the same fresh setup:
 .\scripts\setup-database.ps1 -Reset
 ```
 
+If PowerShell blocks local scripts, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\setup-database.ps1 -Reset
+```
+
 ### 3. Build and run
 
 ```powershell
