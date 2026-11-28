@@ -37,8 +37,8 @@ The solution contains an `.slnx` file. Open it with a recent Visual Studio versi
 ### 1. Clone
 
 ```powershell
-git clone <YOUR-GITHUB-REPOSITORY-URL>
-cd PPIU_Enrollment_System
+git clone https://github.com/loading-dev-20/ppiu_enrollment_system.git
+cd ppiu_enrollment_system
 ```
 
 ### 2. Create the database
